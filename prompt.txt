@@ -1,0 +1,12 @@
+Build a free make.fun entry for "Kitchen Perfumery: An Inspired-by Libre Recipe"
+(slug u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e).
+
+Write one short, simple, original DIY perfume recipe inspired by Libre's public
+notes for one small bottle, 1-800 characters, written by main.py to
+/output/entry.txt. Include all ten notes (lavender, mandarin, blackcurrant,
+petitgrain, orange blossom, jasmine, musk, vanilla, cedar, ambergris), every
+ingredient in grams a beginner can weigh, a top/heart/base pyramid, short
+mixing and maceration steps, and one clear patch-test safety note. It must be
+an original inspired-by blend, not the proprietary formula; ambergris is a
+synthetic ambroxan accord, stated honestly. Longer theory or extra equipment
+is not better.
